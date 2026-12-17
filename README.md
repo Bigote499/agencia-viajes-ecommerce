@@ -34,7 +34,7 @@ La aplicación permite consultar ofertas nacionales e internacionales, visualiza
 ## Estructura del proyecto
 
 ```text
-pre-entrega-frontend/
+agencia-viajes-ecommerce/
 │
 ├── css/
 ├── data/
@@ -49,7 +49,7 @@ pre-entrega-frontend/
 
 ### Opción 1: Sitio publicado
 
-https://bigote499.github.io/pre-entrega-frontend/
+https://bigote499.github.io/agencia-viajes-ecommerce/
 
 ### Opción 2: Localmente
 
@@ -60,7 +60,7 @@ https://bigote499.github.io/pre-entrega-frontend/
 
 ## Repositorio
 
-https://github.com/Bigote499/pre-entrega-frontend
+https://github.com/Bigote499/agencia-viajes-ecommerce
 
 ## Autor
 
