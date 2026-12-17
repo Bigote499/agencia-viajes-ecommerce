@@ -633,6 +633,13 @@ nav a:hover {
   border-radius: 6px;
 }
 
+.emoji-carrito {
+  display: inline-block;
+  filter: sepia(1) saturate(5) hue-rotate(330deg);
+  font-size: 2rem;
+  margin-right: 8px;
+}
+
 /* ==========================================
    FOOTER
 ========================================== */
