@@ -50,6 +50,54 @@
         <ul id="lista-carrito"></ul>
         <h3 id="total-carrito"></h3>
         <button id="vaciar-carrito">Vaciar Carrito</button>
+        <button id="finalizar-compra" type="button">💳 Finalizar compra</button>
+
+        <div id="panel-pago" hidden>
+          <div id="formulario-pago">
+            <label for="email-cliente"
+              >¿A qué email te enviamos el comprobante?</label
+            >
+            <input
+              type="email"
+              id="email-cliente"
+              placeholder="tuemail@ejemplo.com"
+              required
+            />
+
+            <h3>💳 Seleccioná tu medio de pago</h3>
+
+            <label for="medio-pago">Medio de pago:</label>
+
+            <select id="medio-pago" name="medio-pago">
+              <option value="">Seleccionar...</option>
+              <option value="billetera">Billetera virtual (simulada)</option>
+              <option value="tarjeta">Tarjeta (simulada)</option>
+              <option value="transferencia">Transferencia (simulada)</option>
+            </select>
+
+            <button id="confirmar-compra" type="button">
+              Confirmar compra
+            </button>
+
+            <p id="mensaje-compra" role="status" aria-live="polite"></p>
+          </div>
+
+          <div id="compra-exitosa" hidden>
+            <h3>✅ ¡Compra simulada realizada correctamente!</h3>
+
+            <p>Gracias por elegir My Travel Self.</p>
+
+            <p>¡Tu próxima aventura comienza aquí!</p>
+
+            <button id="descargar-comprobante" type="button">
+              📄 Descargar comprobante
+            </button>
+
+            <a href="ofertas.html" class="btn-hero">
+              Ver Destinos y Promociones
+            </a>
+          </div>
+        </div>
       </div>
     </main>
 
@@ -58,6 +106,8 @@
     </footer>
 
     <!-- Enlace al JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
     <script src="../js/carrito.js"></script>
   </body>
 </html>

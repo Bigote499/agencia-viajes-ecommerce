@@ -38,7 +38,7 @@ agencia-viajes-ecommerce/
 │
 ├── css/
 ├── data/
-├── img/
+├── images/
 ├── js/
 ├── pages/
 ├── index.html
